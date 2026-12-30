@@ -23,6 +23,7 @@ Notes:
 - `_layouts/page.html`: shared page title, introduction and readable content column.
 - Local images live in `assets/images/`. Set `portrait` in `_config.yml` to the portrait's site-relative path to use it in the hero and social previews.
 - The legacy `index_backup.md` and source documents in `docs/` remain in the repository but are excluded from the published site to avoid exposing outdated profile content.
+- Keep `vendor` in the Jekyll exclusions: CI installs Bundler dependencies there, and a custom exclusion list replaces Jekyll's defaults.
 - Preserve homepage anchors when moving sections so existing shared links continue to land on a relevant route to the full page.
 
 ## Updated for artifact action deprecation
