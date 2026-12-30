@@ -9,9 +9,6 @@ Published on LinkedIn for 620+ subscribers. Six issues since October 2026. Start
 
 [Read all six issues on LinkedIn](https://www.linkedin.com/newsletters/systems-that-can-act-7516491540945371137/){: .btn .btn-primary target="_blank" rel="noopener noreferrer"}
 
-> **Archive in progress.** LinkedIn holds the published issues. The issue pages below currently contain summaries and source links, not full-text copies. Earlier issues will be indexed here as their archive entries are prepared.
-{: .evidence-note}
-
 Browse by topic: [Context & instructions](#context) · [Harnesses & evaluation](#harnesses) · [Governance & trusted autonomy](#governance)
 
 ## Context & instructions {#context}

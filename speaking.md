@@ -16,6 +16,22 @@ Discussion and live example covering agent workflows, guardrails, accountability
 
 [Read the accompanying notes on LinkedIn](https://www.linkedin.com/posts/raviramchandran_llms-practicalai-agents-activity-7437090384524165120-UAhH){: target="_blank" rel="noopener noreferrer"}
 
+## Speaking sessions {#sessions}
+
+### Leadership in the Age of AI: The Human Skills Paradox
+
+**upGrad · AIverse Hackathon**
+
+A session on why human judgment, empathy and leadership become more important as AI capabilities expand.
+
+[Read upGrad’s event recap on LinkedIn](https://www.linkedin.com/posts/ueducation_aiverse-upgradhackathon-upgradevents-activity-7435315606972841984-ozWq){: target="_blank" rel="noopener noreferrer"}
+
+### Indium · HAIVE community session
+
+A conversation about moving from AI demos to production systems: evaluation, reliability, tool use and verification. We also explored how these capabilities are reshaping engineering practice, teams, roles, architecture and the software lifecycle.
+
+[Read my session recap on LinkedIn](https://www.linkedin.com/posts/raviramchandran_haive-agenticai-softwareengineering-ugcPost-7526600351026941952-IxMV/){: target="_blank" rel="noopener noreferrer"}
+
 ## Speaking themes
 
 - Evaluating enterprise agents beyond task completion
