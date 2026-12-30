@@ -18,19 +18,43 @@ Discussion and live example covering agent workflows, guardrails, accountability
 
 ## Speaking sessions {#sessions}
 
+Public acknowledgements and session material, captured in December 2026. Select an image to enlarge it.
+
 ### Leadership in the Age of AI: The Human Skills Paradox
 
 **upGrad · AIverse Hackathon**
 
 A session on why human judgment, empathy and leadership become more important as AI capabilities expand.
 
-[Read upGrad’s event recap on LinkedIn](https://www.linkedin.com/posts/ueducation_aiverse-upgradhackathon-upgradevents-activity-7435315606972841984-ozWq){: target="_blank" rel="noopener noreferrer"}
+<figure class="report-figure">
+  <a href="{{ '/assets/images/upgrad-speaking-acknowledgement.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size upGrad acknowledgement screenshot">
+    <img src="{{ '/assets/images/upgrad-speaking-acknowledgement.webp' | relative_url }}" width="1232" height="524" alt="upGrad's LinkedIn post names Ravi Ramchandran as the speaker for Leadership in the Age of AI: The Human Skills Paradox." loading="lazy" decoding="async">
+  </a>
+  <figcaption>Cropped screenshot of upGrad’s public acknowledgement. <a href="https://www.linkedin.com/posts/ueducation_aiverse-upgradhackathon-upgradevents-activity-7435315606972841984-ozWq" target="_blank" rel="noopener noreferrer">Read upGrad’s event recap on LinkedIn</a>.</figcaption>
+</figure>
 
 ### Indium · HAIVE community session
 
 A conversation about moving from AI demos to production systems: evaluation, reliability, tool use and verification. We also explored how these capabilities are reshaping engineering practice, teams, roles, architecture and the software lifecycle.
 
 [Read my session recap on LinkedIn](https://www.linkedin.com/posts/raviramchandran_haive-agenticai-softwareengineering-ugcPost-7526600351026941952-IxMV/){: target="_blank" rel="noopener noreferrer"}
+
+<figure class="report-figure">
+  <a href="{{ '/assets/images/indium-haive-host-feedback.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size HAIVE feedback screenshot">
+    <img src="{{ '/assets/images/indium-haive-host-feedback.webp' | relative_url }}" width="1164" height="294" alt="Ram Khizamboor thanks Ravi Ramchandran for the Indium HAIVE interaction, describing a great conversation with deep insights and valuable takeaways." loading="lazy" decoding="async">
+  </a>
+  <figcaption>Ram Khizamboor’s public feedback on the HAIVE session. <a href="https://www.linkedin.com/posts/raviramchandran_haive-agenticai-softwareengineering-ugcPost-7526600351026941952-IxMV/" target="_blank" rel="noopener noreferrer">View the original post and comment thread</a>.</figcaption>
+</figure>
+
+<details>
+  <summary>View the HAIVE event invitation</summary>
+  <figure class="report-figure">
+    <a href="{{ '/assets/images/indium-haive-session.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size HAIVE event invitation">
+      <img src="{{ '/assets/images/indium-haive-session.webp' | relative_url }}" width="1280" height="1146" alt="HAIVE Industry Expert Interaction invitation featuring Ravi Ramchandran and his work in AI platforms and engineering leadership." loading="lazy" decoding="async">
+    </a>
+    <figcaption>The event invitation as shared in my <a href="https://www.linkedin.com/posts/raviramchandran_haive-agenticai-softwareengineering-ugcPost-7526600351026941952-IxMV/" target="_blank" rel="noopener noreferrer">LinkedIn session recap</a>.</figcaption>
+  </figure>
+</details>
 
 ## Speaking themes
 
