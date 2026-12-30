@@ -23,7 +23,8 @@ Notes:
 - `_layouts/page.html`: shared page title, introduction and readable content column.
 - Local images live in `assets/images/`. Set `portrait` in `_config.yml` to the portrait's site-relative path to use it in the hero and social previews.
 - Speaking evidence uses captures of public LinkedIn posts, comments and event material. Preserve attribution, label cropped excerpts, and retain the original-source and full-size image links with each capture.
-- The legacy `index_backup.md` and source documents in `docs/` remain in the repository but are excluded from the published site to avoid exposing outdated profile content.
+- Keep resumes, editorial instructions and other private source documents local-only under `docs/`: Git ignores this directory and Jekyll excludes it from publication. Do not force-add these files.
+- The legacy `index_backup.md` remains tracked but is excluded from the published site to avoid exposing outdated profile content.
 - Keep `vendor` in the Jekyll exclusions: CI installs Bundler dependencies there, and a custom exclusion list replaces Jekyll's defaults.
 - Preserve homepage anchors when moving sections so existing shared links continue to land on a relevant route to the full page.
 

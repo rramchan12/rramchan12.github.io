@@ -88,8 +88,8 @@
       <div class="nav-container">
         <a href="{{ '/' | relative_url }}" class="nav-brand">{{ site.title }}</a>
         <div class="nav-links">
-          <a href="{{ '/writing/' | relative_url }}" class="nav-link"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
           <a href="{{ '/experience/' | relative_url }}" class="nav-link"{% if page.url == '/experience/' %} aria-current="page"{% endif %}>Experience</a>
+          <a href="{{ '/writing/' | relative_url }}" class="nav-link"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
           <a href="{{ '/work/' | relative_url }}" class="nav-link"{% if page.url == '/work/' %} aria-current="page"{% endif %}>Work</a>
           <a href="{{ '/speaking/' | relative_url }}" class="nav-link"{% if page.url == '/speaking/' %} aria-current="page"{% endif %}>Speaking</a>
           <a href="{{ '/#contact' | relative_url }}" class="nav-link">Contact</a>
@@ -105,6 +105,7 @@
       <div class="footer-content">
         <div class="footer-text">
           <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}.</p>
+          <p>Views are my own and do not represent Microsoft.</p>
           <p><a href="{{ '/writing/' | relative_url }}">Writing archive</a> · <a href="https://www.linkedin.com/newsletters/systems-that-can-act-7516491540945371137/" target="_blank" rel="noopener noreferrer">Systems That Can Act on LinkedIn</a></p>
         </div>
         <div class="footer-social">

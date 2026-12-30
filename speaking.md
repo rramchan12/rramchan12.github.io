@@ -69,7 +69,7 @@ My [newsletter and experiments]({{ '/writing/' | relative_url }}) explore these 
 ## Speaker biography {#biography}
 
 <div class="speaker-bio">
-  <p>Ravi Ramchandran leads engineering for Microsoft Teams and AI-assisted operations. His teams build governed workflows that combine agents, tools, policy controls, evaluation and human approval. He writes <a href="{{ '/writing/' | relative_url }}">Systems That Can Act</a>, field notes on evaluating, governing and running AI agents in real engineering work. Previously, he built Azure AI model-platform capabilities and led Walmart search and ML experimentation platforms. He has scaled engineering organizations from 1 to 50+ people, holds two US patents and researches fairness-aware hate-speech detection using large language models.</p>
+  <p>Ravi Ramchandran leads engineering for the Microsoft Teams admin center, connecting product strategy, architecture, organization design, global delivery and production accountability. He has built and unified engineering charters from incubation to scaled production across India and the US. He writes <a href="{{ '/writing/' | relative_url }}">Systems That Can Act</a>, field notes on evaluating, governing and running AI agents in real engineering work. Previously, he built Azure AI model-platform capabilities and led Walmart search and ML experimentation platforms. His teams reduced model-integration time by 40% at Azure AI and increased search benchmarking throughput by 15% at Walmart. He has scaled engineering organizations from 1 to 50+ people, holds two US patents and researches fairness-aware hate-speech detection using large language models.</p>
 </div>
 
 ---

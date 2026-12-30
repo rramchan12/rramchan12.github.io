@@ -21,6 +21,7 @@ Browse by topic: [Context & instructions](#context) · [Harnesses & evaluation](
     <span class="proof-type">Issue #6 · Summary &amp; links</span>
     <h3>The Stale Commands Moved Too</h3>
     <p>36 runs across two coding models, testing how guidance files carry new team rules, token costs and stale commands.</p>
+    <p>For leaders: before adding another rule to an agent's instruction file, remove the stale ones. The longer file carried old commands along with the new rule.</p>
     <a href="{{ '/writing/the-stale-commands-moved-too/' | relative_url }}">Issue notes, original &amp; experiment <span aria-hidden="true">→</span></a>
   </div>
 </article>
@@ -35,6 +36,7 @@ Browse by topic: [Context & instructions](#context) · [Harnesses & evaluation](
     <span class="proof-type">Issue #5 · Summary &amp; links</span>
     <h3>How Much Harness Does a Coding Agent Need?</h3>
     <p>A 30-run comparison of prescriptive and minimal harnesses across task complexity, accumulated instructions and fixed workflows.</p>
+    <p>For leaders: ask what each layer of agent harness buys before making it mandatory. In these small tasks, more structure added cost without improving correctness.</p>
     <a href="{{ '/writing/how-much-harness/' | relative_url }}">Issue notes, original &amp; experiment <span aria-hidden="true">→</span></a>
   </div>
 </article>

@@ -12,7 +12,7 @@ permalink: /experience/
 **Principal Group Engineering Manager**  
 April 2024 – Present · Greater Bengaluru Area
 
-I lead engineering for Microsoft Teams and AI-assisted operations, following work on Azure AI model-platform capabilities. My scope spans product delivery, platform architecture, operating mechanisms and organization design.
+I lead India site engineering for the Microsoft Teams admin center, following work on Azure AI. My role connects product strategy, architecture, organization design, global delivery and production accountability across large-scale enterprise platforms.
 
 #### Microsoft Teams
 
@@ -26,7 +26,7 @@ I lead engineering for Microsoft Teams and AI-assisted operations, following wor
 
 - Led model onboarding, lifecycle management and deployment for enterprise AI workloads.
 - Architected serving and control-plane systems against reliability, governance, performance and latency targets.
-- Automated onboarding and cut integration time by 40%.
+- Automated model validation, onboarding and deployment, reducing model-integration time by 40%.
 - Increased operational resolution capacity by 33% and reduced incidents by 15%.
 - Grew the organization from 1 to 50+ engineers and managers and built the leadership bench.
 
@@ -75,10 +75,12 @@ Built an insurance adjudication product with configurable rules for identifying 
 
 | Outcome | Context |
 | --- | --- |
-| 50+ people | Engineering organizations built and scaled |
+| Multiple charters | Engineering leadership across India and the US |
+| 1 → 50+ people | Engineering organizations built and scaled |
 | $500M+ | Topline impact associated with experimentation and decision systems |
 | 50% | Conversion improvement from customer discovery systems |
-| 40% | Faster AI-platform integration through automated onboarding |
+| 40% | Less model-integration time through automated onboarding at Azure AI |
+| 15% | Higher search benchmarking throughput at Walmart |
 | 33% | Increase in operational resolution capacity |
 | 15% | Reduction in incidents through automation and system redesign |
 

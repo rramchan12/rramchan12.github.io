@@ -12,9 +12,6 @@ description: "Director of Engineering | Large-Scale AI & Cloud Platforms"
   </p>
   
   <div class="contact-info">
-    <a href="tel:+919449720790" class="contact-link">
-      <i class="fas fa-phone"></i> +91.9449720790
-    </a>
     <a href="mailto:ravi.ramchandran01@gmail.com" class="contact-link">
       <i class="fas fa-envelope"></i> ravi.ramchandran01@gmail.com
     </a>
