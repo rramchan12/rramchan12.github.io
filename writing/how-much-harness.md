@@ -15,6 +15,13 @@ issue: 5
 
 A 30-run comparison of prescriptive and minimal harnesses across task complexity, accumulated instructions and fixed workflows.
 
+<figure class="report-figure">
+  <a href="https://rramchan12.github.io/harness-effectiveness-poc/" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/assets/images/harness-experiment.webp' | relative_url }}" width="1280" height="404" alt="Public Harness Effectiveness report summary showing the 30-run comparison." loading="lazy" decoding="async">
+  </a>
+  <figcaption>A screenshot of the report summary. <a href="https://rramchan12.github.io/harness-effectiveness-poc/" target="_blank" rel="noopener noreferrer">Inspect the live results and limitations</a>.</figcaption>
+</figure>
+
 ## Read & inspect
 
 - [Read Issue #5 on LinkedIn](https://www.linkedin.com/pulse/systems-can-act-issue-5-ravi-ramchandran-fghuf/){: target="_blank" rel="noopener noreferrer"}.

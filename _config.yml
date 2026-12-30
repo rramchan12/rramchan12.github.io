@@ -1,6 +1,7 @@
 title: Ravi Ramchandran
 description: Engineering Executive | Enterprise AI Agents, Platform Strategy and Agent Evaluation
 author: Ravi Ramchandran
+portrait: "/assets/images/ravi-ramchandran.webp"
 lsi: false
 safe: true
 source: .
@@ -13,3 +14,9 @@ kramdown:
   syntax_highlighter: rouge
 url: "https://rramchan12.github.io"
 baseurl: ""
+exclude:
+  - index_backup.md
+  - README.md
+  - docs
+  - Gemfile
+  - Gemfile.lock

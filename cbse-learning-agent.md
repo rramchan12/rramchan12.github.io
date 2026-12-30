@@ -1,10 +1,8 @@
 ---
-layout: default
+layout: page
 title: "CBSE Learning Agent"
 description: "A prototype for curriculum-grounded, AI-assisted tutoring"
 ---
-
-# CBSE Learning Agent
 
 Students often need help when a teacher is not available. A generic chatbot can answer quickly, but it may ignore the syllabus or invent facts. This prototype tests a narrower approach: retrieve relevant CBSE material first, then generate the explanation.
 

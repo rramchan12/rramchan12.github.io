@@ -3,20 +3,25 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="{{ page.description | default: site.description }}">
-    <title>{{ page.title | default: site.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <title>{{ page.title | default: site.title | escape }}{% unless page.url == '/' %} | {{ site.title | escape }}{% endunless %}</title>
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+    <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:type" content="website">
+    {% if site.portrait %}<meta property="og:image" content="{{ site.portrait | absolute_url }}">{% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/dark-theme.css' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Ravi Ramchandran",
       "url": "{{ site.url }}",
+      {% if site.portrait %}"image": {{ site.portrait | absolute_url | jsonify }},{% endif %}
       "jobTitle": "Principal Group Engineering Manager / Director, Software Engineering",
       "description": {{ page.description | default: site.description | jsonify }},
       "worksFor": {
@@ -67,7 +72,8 @@
         "Enterprise AI platforms",
         "Agentic AI systems",
         "AI-agent evaluation",
-        "Enterprise administration",
+        "Microsoft Teams",
+        "AI-assisted operations",
         "Distributed systems",
         "Machine learning experimentation",
         "Search and ranking systems",
@@ -77,22 +83,21 @@
     </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <nav class="navbar" aria-label="Main navigation">
       <div class="nav-container">
         <a href="{{ '/' | relative_url }}" class="nav-brand">{{ site.title }}</a>
         <div class="nav-links">
-          <a href="{{ '/#about' | relative_url }}" class="nav-link">About</a>
-          <a href="{{ '/writing/' | relative_url }}" class="nav-link">Writing</a>
-          <a href="{{ '/#experience' | relative_url }}" class="nav-link">Experience</a>
-          <a href="{{ '/#skills' | relative_url }}" class="nav-link">Skills</a>
-          <a href="{{ '/#proof' | relative_url }}" class="nav-link">Proof</a>
-          <a href="{{ '/#speaking' | relative_url }}" class="nav-link">Speaking</a>
+          <a href="{{ '/writing/' | relative_url }}" class="nav-link"{% if page.url contains '/writing/' %} aria-current="page"{% endif %}>Writing</a>
+          <a href="{{ '/experience/' | relative_url }}" class="nav-link"{% if page.url == '/experience/' %} aria-current="page"{% endif %}>Experience</a>
+          <a href="{{ '/work/' | relative_url }}" class="nav-link"{% if page.url == '/work/' %} aria-current="page"{% endif %}>Work</a>
+          <a href="{{ '/speaking/' | relative_url }}" class="nav-link"{% if page.url == '/speaking/' %} aria-current="page"{% endif %}>Speaking</a>
           <a href="{{ '/#contact' | relative_url }}" class="nav-link">Contact</a>
         </div>
       </div>
     </nav>
 
-    <main class="main-content">
+    <main class="main-content" id="main-content">
       {{ content }}
     </main>
 
@@ -103,12 +108,8 @@
           <p><a href="{{ '/writing/' | relative_url }}">Writing archive</a> · <a href="https://www.linkedin.com/newsletters/systems-that-can-act-7516491540945371137/" target="_blank" rel="noopener noreferrer">Systems That Can Act on LinkedIn</a></p>
         </div>
         <div class="footer-social">
-          <a href="https://github.com/rramchan12" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/raviramchandran/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <a href="https://github.com/rramchan12" class="social-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/raviramchandran/" class="social-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
     </footer>

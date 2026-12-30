@@ -2,32 +2,34 @@
 layout: default
 ---
 
-<section class="hero">
-  <div class="hero-content">
+<div class="container">
+  <section class="hero" id="about">
     <div class="hero-text">
-      <p class="hero-kicker">Enterprise AI · Governed Agents · Platform Strategy</p>
-      <h1 class="hero-title">{{ page.title }}</h1>
-      <p class="hero-subtitle">{{ page.description | default: site.description }}</p>
-      <p class="hero-description">I build teams and systems that make enterprise agents safe, measurable, and useful. I write Systems That Can Act: field notes on evaluating, governing and running AI agents in real engineering work.</p>
+      <p class="eyebrow">Engineering leadership · Enterprise AI</p>
+      <h1>{{ page.title }}</h1>
+      <p class="hero-statement">Systems that can act.<br>Teams that can deliver.</p>
+      <p class="hero-description">I lead engineering for Microsoft Teams and AI-assisted operations. Previously, I built Azure AI model-platform capabilities and led Walmart search and ML experimentation platforms. I build teams and systems that make enterprise agents safe, measurable and useful.</p>
       <div class="hero-cta">
-        <a href="#writing" class="btn btn-primary">Read Writing &amp; Experiments</a>
-        <a href="#proof" class="btn btn-secondary">Explore Proof of Work</a>
-        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-        <span class="btn btn-disabled" aria-disabled="true" title="Downloadable résumé URL forthcoming">Résumé forthcoming</span>
+        <a href="{{ '/writing/' | relative_url }}" class="btn btn-primary">Read my writing <span aria-hidden="true">→</span></a>
+        <a href="{{ '/experience/' | relative_url }}" class="btn btn-secondary">Explore my work</a>
       </div>
     </div>
     <div class="hero-image">
-      <div class="portrait-placeholder" role="img" aria-label="Professional photograph placeholder">
-        <i class="fas fa-user-tie" aria-hidden="true"></i>
-        <span>Professional photograph</span>
-        <small>Placeholder</small>
-      </div>
+      {% if site.portrait %}
+      <img class="portrait" src="{{ site.portrait | relative_url }}" width="600" height="600" alt="Ravi Ramchandran" fetchpriority="high" decoding="async">
+      {% else %}
+      <div class="portrait-monogram" aria-hidden="true">RR<span>Build. Measure. Trust.</span></div>
+      {% endif %}
+      <p class="portrait-caption">Microsoft Teams · Azure AI · Ex-Walmart</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="about" class="section">
-  <div class="container">
-    {{ content }}
+  <div class="metric-strip" id="impact" aria-label="Selected career highlights">
+    <div><strong>50+</strong><span>People in organizations built &amp; scaled</span></div>
+    <div><strong>40%</strong><span>Faster AI-platform onboarding</span></div>
+    <div><strong>2</strong><span>US patents</span></div>
   </div>
-</section>
+  <p class="metric-context">Business metrics reflect my operating record. <a href="{{ '/experience/#impact' | relative_url }}">Context &amp; evidence <span aria-hidden="true">→</span></a></p>
+
+  {{ content }}
+</div>

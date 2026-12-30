@@ -14,6 +14,17 @@ Notes:
 - Keep subscriber and issue counts in the homepage and archive introduction current when publishing updates.
 - Validate locally with `bundle exec jekyll build`; preview with `bundle exec jekyll serve`.
 
+## Site structure
+
+- `index.md` and `_layouts/home.html`: short introduction, highlights, featured writing and contact.
+- `experience.md`: LinkedIn-aligned roles, operating record, expertise and postgraduate education.
+- `work.md`: public experiments, research and patents.
+- `speaking.md`: public conversations, themes and speaker biography.
+- `_layouts/page.html`: shared page title, introduction and readable content column.
+- Local images live in `assets/images/`. Set `portrait` in `_config.yml` to the portrait's site-relative path to use it in the hero and social previews.
+- The legacy `index_backup.md` and source documents in `docs/` remain in the repository but are excluded from the published site to avoid exposing outdated profile content.
+- Preserve homepage anchors when moving sections so existing shared links continue to land on a relevant route to the full page.
+
 ## Updated for artifact action deprecation
 
 The Pages workflow has been updated to avoid using deprecated artifact actions. Specifically, the workflow now uses `actions/upload-pages-artifact@v2` which depends on the newer artifact implementation instead of `actions/upload-artifact@v3`.

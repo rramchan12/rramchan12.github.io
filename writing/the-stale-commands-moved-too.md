@@ -17,6 +17,13 @@ issue: 6
 
 These are observations from this experiment, not a general benchmark for every model or repository.
 
+<figure class="report-figure">
+  <a href="https://rramchan12.github.io/interoperable-context-poc/" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/assets/images/context-experiment.webp' | relative_url }}" width="1280" height="596" alt="Screenshot of the public report summary showing the 36-attempt study." loading="lazy" decoding="async">
+  </a>
+  <figcaption>The public report behind this issue. Follow the image to inspect the live results.</figcaption>
+</figure>
+
 ## Read & inspect
 
 - [Read Issue #6 on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7543255025830227968/){: target="_blank" rel="noopener noreferrer"}.
