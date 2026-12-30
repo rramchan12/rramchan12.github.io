@@ -1,0 +1,14 @@
+---
+layout: default
+---
+
+<article class="section writing-page">
+  <div class="container">
+    <p><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/writing/' | relative_url }}">Writing &amp; Experiments</a></p>
+    <p class="eyebrow">SYSTEMS THAT CAN ACT{% if page.issue %} · ISSUE #{{ page.issue }}{% endif %}</p>
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+    <hr>
+    <p><a href="{{ '/#writing' | relative_url }}">Featured writing &amp; experiments</a> · <a href="{{ '/#proof' | relative_url }}">More proof of work</a> · <a href="https://www.linkedin.com/in/raviramchandran/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p>
+  </div>
+</article>

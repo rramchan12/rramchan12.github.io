@@ -11,6 +11,49 @@ description: "Engineering Executive | Enterprise AI Agents, Platform Strategy an
   </p>
 </div>
 
+## Writing & Experiments {#writing}
+
+I write *Systems That Can Act*, a LinkedIn newsletter for 620+ subscribers. It is field notes on evaluating, governing and running AI agents in real engineering work. Recent issues are built on small experiments I run myself, with the code and raw results public.
+
+[Browse the writing archive]({{ '/writing/' | relative_url }}) for issues grouped by topic, links to the original writing, and the experiments behind it. Full-text archives will be added here over time; each issue page marks its current status.
+
+<div class="proof-grid">
+  <article class="proof-card">
+    <span class="proof-type">Newsletter</span>
+    <h3>Systems That Can Act</h3>
+    <p>Field notes on engineering AI systems beyond the demo: evaluation, reliability, governance and trusted autonomy. Six issues since October 2026.</p>
+    <a href="https://www.linkedin.com/newsletters/systems-that-can-act-7516491540945371137/" target="_blank" rel="noopener noreferrer">Read all issues <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="proof-card">
+    <span class="proof-type">Issue #6 · Experiment</span>
+    <h3>The Stale Commands Moved Too</h3>
+    <p>36 runs across two coding models. A 13-line guidance file carried a new team rule in 3 of 3 runs on both models; with no file, 0 of 3. A 203-line file also carried it, at up to 5.5x the tokens, and kept running commands that no longer exist.</p>
+    <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543255025830227968/" target="_blank" rel="noopener noreferrer">Read the issue <span aria-hidden="true">→</span></a>
+    <a href="{{ '/writing/the-stale-commands-moved-too/' | relative_url }}">Archive notes &amp; experiment links <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="proof-card">
+    <span class="proof-type">Experiment code &amp; results</span>
+    <h3>Interoperable Context PoC</h3>
+    <p>The harness, tasks, run ledger and report behind Issue #6, with a public results site.</p>
+    <a href="https://rramchan12.github.io/interoperable-context-poc/" target="_blank" rel="noopener noreferrer">See the results <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="proof-card">
+    <span class="proof-type">Issue #5 · Experiment</span>
+    <h3>How Much Harness Does a Coding Agent Need?</h3>
+    <p>A 30-run comparison of prescriptive and minimal harnesses across task complexity, accumulated instructions and fixed workflows.</p>
+    <a href="https://www.linkedin.com/pulse/systems-can-act-issue-5-ravi-ramchandran-fghuf/" target="_blank" rel="noopener noreferrer">Read the issue <span aria-hidden="true">→</span></a>
+    <a href="{{ '/writing/how-much-harness/' | relative_url }}">Archive notes &amp; experiment links <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="proof-card">
+    <span class="proof-type">Experiment code</span>
+    <h3>Harness Effectiveness PoC</h3>
+    <p>Scenarios, hidden acceptance tests and scoring for the Issue #5 study.</p>
+    <a href="https://github.com/rramchan12/harness-effectiveness-poc" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">→</span></a>
+  </article>
+</div>
+
+---
+
 ## Leadership Impact {#impact}
 
 <div class="metric-grid">
@@ -119,7 +162,7 @@ Progressive roles across enterprise architecture, engineering management, ERP pl
 
 ## Proof of Work {#proof}
 
-The public record includes two patents, working code, research data, tests, an agent demonstration, and a third-party podcast.
+The public record includes two patents, working code, research data, tests, an agent demonstration, and a third-party podcast. The [Writing & Experiments section](#writing) connects recent newsletter issues to their public code and results.
 
 <div class="proof-grid">
   <article class="proof-card">
@@ -176,6 +219,7 @@ The public record includes two patents, working code, research data, tests, an a
 
 | Signal | Evidence | Source |
 | --- | --- | --- |
+| Coding-agent harnesses and context | Newsletter issues #5 and #6, experiment code, and results | [Writing archive]({{ '/writing/' | relative_url }}) and linked public experiments |
 | Governed enterprise agents | Podcast, LinkedIn post, and live example | Third-party host and public post |
 | Agent orchestration | Working YAML, Python, JSON, and Git implementation | Published build notes |
 | AI research and evaluation | Dataset, code, tests, evaluation, and presentation | Public repositories and video |
@@ -211,7 +255,7 @@ Additional education includes the Executive Management Programme at IIM Bangalor
 ## Speaker Biography {#speaking}
 
 <div class="speaker-bio">
-  <p>Ravi Ramchandran leads engineering for Microsoft Teams administration and AI-assisted operations. His teams build governed workflows that combine agents, tools, policy controls, evaluation, and human approval. Previously, he built Azure AI model-platform capabilities and led Walmart search and ML experimentation platforms. He has scaled engineering organizations from 1 to 40+ people, holds two US patents, and researches fairness-aware hate-speech detection using large language models.</p>
+  <p>Ravi Ramchandran leads engineering for Microsoft Teams administration and AI-assisted operations. His teams build governed workflows that combine agents, tools, policy controls, evaluation, and human approval. He writes <a href="{{ '/writing/' | relative_url }}">Systems That Can Act</a>, field notes on evaluating, governing and running AI agents in real engineering work. Previously, he built Azure AI model-platform capabilities and led Walmart search and ML experimentation platforms. He has scaled engineering organizations from 1 to 40+ people, holds two US patents, and researches fairness-aware hate-speech detection using large language models.</p>
 </div>
 
 ### Suggested speaking themes

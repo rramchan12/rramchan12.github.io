@@ -31,6 +31,11 @@
       ],
       "subjectOf": [
         {
+          "@type": "CreativeWorkSeries",
+          "name": "Systems That Can Act",
+          "url": "https://www.linkedin.com/newsletters/systems-that-can-act-7516491540945371137/"
+        },
+        {
           "@type": "Article",
           "name": "How I Built a Mini Gas Town to Learn Agent Orchestration",
           "url": "https://www.linkedin.com/pulse/how-i-built-mini-gas-town-learn-agent-orchestration-ravi-ramchandran-czm9c"
@@ -72,11 +77,12 @@
     </script>
   </head>
   <body>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <div class="nav-container">
         <a href="{{ '/' | relative_url }}" class="nav-brand">{{ site.title }}</a>
         <div class="nav-links">
           <a href="{{ '/#about' | relative_url }}" class="nav-link">About</a>
+          <a href="{{ '/writing/' | relative_url }}" class="nav-link">Writing</a>
           <a href="{{ '/#experience' | relative_url }}" class="nav-link">Experience</a>
           <a href="{{ '/#skills' | relative_url }}" class="nav-link">Skills</a>
           <a href="{{ '/#proof' | relative_url }}" class="nav-link">Proof</a>
@@ -94,6 +100,7 @@
       <div class="footer-content">
         <div class="footer-text">
           <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}.</p>
+          <p><a href="{{ '/writing/' | relative_url }}">Writing archive</a> · <a href="https://www.linkedin.com/newsletters/systems-that-can-act-7516491540945371137/" target="_blank" rel="noopener noreferrer">Systems That Can Act on LinkedIn</a></p>
         </div>
         <div class="footer-social">
           <a href="https://github.com/rramchan12" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer">

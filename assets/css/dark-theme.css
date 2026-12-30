@@ -25,6 +25,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
 }
 
 body {
@@ -63,7 +64,9 @@ body {
 
 .nav-links {
   display: flex;
-  gap: 2rem;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .nav-link {
@@ -421,6 +424,31 @@ tr:last-child td {
   font-weight: 600;
 }
 
+.proof-card > a + a {
+  margin-top: 0;
+  padding-top: 0.75rem;
+}
+
+.writing-page .container {
+  max-width: 900px;
+}
+
+.writing-page h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.writing-page h2 {
+  margin-top: 2.5rem;
+  text-align: left;
+  font-size: 1.8rem;
+}
+
+.writing-page ul {
+  padding-left: 1.5rem;
+}
+
 .proof-type {
   color: var(--accent-color);
   font-size: 0.75rem;
@@ -657,11 +685,31 @@ tr:last-child td {
 }
 
 /* Responsive Design */
-@media (max-width: 768px) {
-  .nav-links {
-    display: none;
+@media (max-width: 1024px) {
+  .navbar {
+    position: static;
   }
-  
+
+  .nav-container {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .main-content {
+    margin-top: 0;
+  }
+
+  html {
+    scroll-padding-top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
   .hero-content {
     grid-template-columns: 1fr;
     text-align: center;
